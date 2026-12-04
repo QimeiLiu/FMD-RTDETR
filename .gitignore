@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Training / inference outputs
+runs/
+weights/
+*.pt
+*.onnx
+*.engine
+
+# Datasets (do not commit raw data)
+data/images/
+data/labels/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
